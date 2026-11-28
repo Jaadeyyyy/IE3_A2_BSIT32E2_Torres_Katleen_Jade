@@ -14,7 +14,9 @@
       "commandName": "Project",
       "dotnetRunMessages": true,
       "launchBrowser": false,
-      "applicationUrl": "https://localhost:8000;http://localhost:8001",
+      "applicationUrl": "https://localhost:8000;dotnet tool install --global dotnet-ef --version 8.0.11
+dotnet ef migrations add AddCourseEntity
+dotnet ef database update",
       "environmentVariables": {
         "ASPNETCORE_ENVIRONMENT": "Development"
       }
